@@ -1,0 +1,5 @@
+CLIENT_NAME,PROJECT,AMOUNT,DATE,output_filename
+John Doe,Website Redesign,$10000,2024-10-18,contract_john_doe.docx
+Jane Smith,Mobile App Development,$25000,2024-10-19,contract_jane_smith.docx
+Bob Johnson,SEO Consulting,$15000,2024-10-20,contract_bob_johnson.docx
+Alice Williams,Brand Identity,$8000,2024-10-21,contract_alice_williams.docx
